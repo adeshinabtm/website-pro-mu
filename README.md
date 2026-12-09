@@ -14,13 +14,13 @@ Then open `http://localhost:8000`.
 
 ## Contact form
 
-The contact form posts securely to FormSubmit, which forwards submissions to
-`info@promudi.com.ng`. FormSubmit requires a one-time confirmation at that mailbox after the
-first submission. The destination mailbox and its MX records must be configured before the
-confirmation can be received.
+The contact form posts directly to `contact.php` on the production host. PHP validates and
+rate-limits submissions, then delivers them to the existing `info@promudi.com.ng` mailbox with
+the visitor's email set as the reply-to address. Contact details are not stored on the site
+after delivery.
 
 ## Deploy
 
 The production site is hosted at `https://promudi.com.ng/` in the domain's `public_html`
-directory. Static file updates can be copied directly into that directory through the hosting
-control panel.
+directory. Updates must include `contact.php`; the form is not expected to send mail when the
+site is previewed with a static-only local server.
