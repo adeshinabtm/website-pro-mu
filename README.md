@@ -21,8 +21,6 @@ confirmation can be received.
 
 ## Deploy
 
-The deployed GitHub Pages preview is `https://adeshinabtm.github.io/promudi-website/`.
-To use `promudi.com.ng`, point its apex and `www` DNS records to GitHub Pages, then add the
-custom domain in the repository's Pages settings. Mail hosting for the domain must be
-configured separately so `info@promudi.com.ng` can receive the FormSubmit activation email
-and future enquiries.
+The production site is hosted at `https://promudi.com.ng/` in the domain's `public_html`
+directory. Static file updates can be copied directly into that directory through the hosting
+control panel.
